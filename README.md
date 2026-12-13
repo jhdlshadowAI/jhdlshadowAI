@@ -17,6 +17,16 @@ I'm working toward a career in quantitative research. Right now, that means stre
 
 I care about the process as much as the result: clear assumptions, careful experiments, readable code, and honest conclusions.
 
+## Featured research
+
+### [Market Regime Research Lab](projects/market-regime-lab/)
+
+A reproducible Python study of trend strength and realized volatility. It calculates rolling market features, classifies observations into four interpretable regimes, exports a research dataset, and produces a timeline chart.
+
+**Stack:** Python · NumPy · pandas · Matplotlib · pytest
+
+<sub>Educational research project. Labels are descriptive heuristics, not forecasts or trading signals.</sub>
+
 ## What I'm focused on
 
 - **Quantitative methods** — probability, statistics, linear algebra, and time-series analysis
@@ -35,19 +45,6 @@ I care about the process as much as the result: clear assumptions, careful exper
 </p>
 
 I also use Git and Jupyter as part of my learning and research workflow. I'm continuing to build my foundations in systems and software engineering.
-
-## What you'll find here
-
-This profile is a working notebook of my progress—not a catalogue of claims. I'll use it to share projects as they become useful and complete:
-
-| Direction | What I want to build |
-| --- | --- |
-| Quantitative research | Small, reproducible studies of financial data |
-| Options analytics | Pricing, Greeks, and volatility experiments |
-| Backtesting | Research tools with transparent assumptions and realistic costs |
-| Data engineering | Reliable pipelines, validation, and diagnostics |
-
-Only completed and documented work will be presented as a finished project.
 
 ## How I approach research
 
