@@ -21,9 +21,13 @@ I care about the process as much as the result: clear assumptions, careful exper
 
 ### [Market Regime Research Lab](projects/market-regime-lab/)
 
+[![Tests](https://github.com/jhdlshadowAI/jhdlshadowAI/actions/workflows/market-regime-lab-tests.yml/badge.svg)](https://github.com/jhdlshadowAI/jhdlshadowAI/actions/workflows/market-regime-lab-tests.yml)
+
 A reproducible Python study of trend strength and realized volatility. It calculates rolling market features, classifies observations into four interpretable regimes, exports a research dataset, and produces a timeline chart.
 
 **Stack:** Python · NumPy · pandas · Matplotlib · pytest
+
+[Project documentation](projects/market-regime-lab/README.md) · [Research notes](projects/market-regime-lab/RESEARCH_NOTES.md) · [Contribution guide](projects/market-regime-lab/CONTRIBUTING.md)
 
 <sub>Educational research project. Labels are descriptive heuristics, not forecasts or trading signals.</sub>
 
