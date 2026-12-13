@@ -1,116 +1,67 @@
-<!--
-  JAHIDUL ISLAM SOHEL | GitHub Profile
-  Focus: Quantitative Finance, Research Computing & Software Engineering
--->
+<!-- Profile README: concise, personal, and intentionally honest. -->
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&section=header&text=JAHIDUL%20ISLAM%20SOHEL&fontSize=34&fontColor=E6EDF3&fontAlignY=38&desc=QUANTITATIVE%20FINANCE%20%20%2F%20%20SOFTWARE%20ENGINEERING&descSize=12&descAlignY=60&color=0:080F1A,50:10243A,100:080F1A" width="100%" alt="Animated navy header"/>
-
-<br/>
-
-### Computer Science & Engineering Student | Aspiring Quantitative Researcher
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3200&pause=900&color=79C0FF&center=true&vCenter=true&width=620&lines=Computer+Science+%26+Engineering;Learning+Quantitative+Finance;Python+%7C+Statistics+%7C+Financial+Markets;Building+research-focused+software" alt="Animated profile tagline"/>
-
-[GitHub Profile](https://github.com/jhdlshadowAI) &nbsp;·&nbsp; [Repositories](https://github.com/jhdlshadowAI?tab=repositories)
-
+  <img src="assets/profile-header.svg" alt="Ideas, tested with code — Quantitative Finance and Software Engineering" width="100%" />
+  <h1>Jahidul Islam Sohel</h1>
+  <p><strong>Computer Science & Engineering · Quantitative Finance · Python</strong></p>
+  <p><a href="https://github.com/jhdlshadowAI?tab=repositories">Explore my repositories</a></p>
 </div>
 
 ---
 
-## Overview
+## A little about me
 
-I am a Computer Science and Engineering student developing a foundation in **quantitative finance and research-oriented software engineering**.
+I'm a Computer Science and Engineering student interested in the space where **mathematics, financial markets, and software** meet.
 
-I am particularly interested in how mathematical models, statistical methods, and well-engineered computational systems can be used to investigate financial markets. My approach is research-first: understand the assumptions, test the hypothesis, measure the limitations, and make the work reproducible.
+I'm working toward a career in quantitative research. Right now, that means strengthening the fundamentals: learning the mathematics behind models, using Python to investigate data, and understanding how real financial markets behave.
 
-**Current academic and technical interests**
+I care about the process as much as the result: clear assumptions, careful experiments, readable code, and honest conclusions.
 
-- Quantitative research, statistical modelling, and financial time series
-- Derivatives, options pricing, volatility, and risk
-- Market microstructure, liquidity, and execution
-- Scientific Python, numerical methods, and data engineering
-- Algorithms, software design, testing, and reproducible research
+## What I'm focused on
 
-## Research domains
+- **Quantitative methods** — probability, statistics, linear algebra, and time-series analysis
+- **Derivatives & volatility** — options, pricing models, Greeks, and volatility
+- **Market structure** — order books, liquidity, spreads, and execution
+- **Research engineering** — numerical computing, data quality, and reproducible experiments
+- **Computer science** — algorithms, software design, and stronger engineering fundamentals
 
-| Area | Questions and methods I am studying |
-|:--|:--|
-| **Quantitative methods** | Hypothesis design, statistical inference, regression, time-series analysis |
-| **Derivatives & volatility** | Option valuation, Greeks, implied volatility, volatility dynamics |
-| **Market microstructure** | Order books, liquidity, spreads, execution quality, transaction costs |
-| **Portfolio & risk** | Risk measurement, drawdowns, sensitivity analysis, stress scenarios |
-| **Research engineering** | Data validation, backtesting methodology, experiment tracking, reproducibility |
+## Tools I use
 
-## Technical stack
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
+</p>
 
-<div align="center">
+I also use Git and Jupyter as part of my learning and research workflow. I'm continuing to build my foundations in systems and software engineering.
 
-**Programming & scientific computing**
+## What you'll find here
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
+This profile is a working notebook of my progress—not a catalogue of claims. I'll use it to share projects as they become useful and complete:
 
-**Tools & engineering — currently expanding**
+| Direction | What I want to build |
+| --- | --- |
+| Quantitative research | Small, reproducible studies of financial data |
+| Options analytics | Pricing, Greeks, and volatility experiments |
+| Backtesting | Research tools with transparent assumptions and realistic costs |
+| Data engineering | Reliable pipelines, validation, and diagnostics |
 
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+Only completed and documented work will be presented as a finished project.
 
-</div>
+## How I approach research
 
-| Capability | Current focus |
-|:--|:--|
-| Programming | Python; strengthening software engineering fundamentals |
-| Numerical & data work | NumPy, pandas, SciPy |
-| Computer science | Data structures, algorithms, C++, operating systems |
-| Research workflow | Jupyter, Git, documentation, validation |
+1. Start with a specific question and a testable hypothesis.
+2. Understand the data before drawing conclusions.
+3. Check assumptions and watch for leakage and bias.
+4. Validate results beyond the sample used to develop an idea.
+5. Account for costs, liquidity, and practical constraints.
+6. Document limitations—including results that do not work.
 
-## Contribution activity\n\n<div align="center">\n\n<img src="https://raw.githubusercontent.com/jhdlshadowAI/jhdlshadowAI/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution graph snake" width="100%"/>\n\n</div>\n\n## What I am building toward
+<sub>Anything shared here is for learning and research; it is not investment advice or a claim of live trading performance.</sub>
 
-I use GitHub to keep my code, notes, and experiments organised. Over time, I want this page to become a useful record of what I have studied and built.
-
-| Project direction | Intended deliverable |
-|:--|:--|
-| **Quant Research Lab** | Well-documented statistical studies using financial datasets |
-| **Options Analytics** | Pricing models, Greeks, volatility analysis, scenario tools |
-| **Backtesting Research** | A transparent event-driven research framework with realistic costs |
-| **Market Data Engineering** | Data ingestion, cleaning, validation, and quality diagnostics |
-| **Research Utilities** | Tested, reusable Python components for quantitative workflows |
-
-*Projects will be featured here as they are implemented and documented. Planned work is not presented as completed work.*
-
-## Research methodology
-
-When I work on a research project, I try to:
-
-1. **Define the hypothesis** — state the question and the economic or statistical rationale.
-2. **Establish data integrity** — document provenance, timestamps, missing values, and transformations.
-3. **Prevent bias** — guard against look-ahead bias, leakage, survivorship bias, and inappropriate selection.
-4. **Validate out of sample** — separate research, validation, and test periods; use robust checks where appropriate.
-5. **Model implementation costs** — consider fees, spread, slippage, liquidity, and execution constraints.
-6. **Report honestly** — disclose assumptions, uncertainty, limitations, and unsuccessful results.
-
-> Code, models, and backtests published here are educational research—not investment advice, audited performance, or evidence of live trading results.
-
-## What I am learning now
-
-- Deepen probability, statistics, linear algebra, calculus, and optimization.
-- Improve Python-based numerical and statistical research workflows.
-- Study derivatives, volatility, and market microstructure from first principles.
-- Build stronger foundations in algorithms, C++, Linux, and software testing.
-- Publish small, complete projects with clear documentation and reproducible results.
-
-## Connect
+---
 
 <div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-jhdlshadowAI-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jhdlshadowAI)
-
-**Research with discipline. Engineer with care. Learn continuously.**
-
+  <sub>Building steadily. Learning in public.</sub>
 </div>
