@@ -5,13 +5,13 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=170&section=header&text=JAHIDUL%20ISLAM%20SOHEL&fontSize=36&fontColor=E6EDF3&fontAlignY=42&desc=QUANTITATIVE%20FINANCE%20%20%2F%20%20RESEARCH%20COMPUTING%20%20%2F%20%20SOFTWARE%20ENGINEERING&descSize=12&descAlignY=67&color=0:080F1A,50:10243A,100:080F1A" width="100%" alt="Jahidul Islam Sohel — Quantitative Finance, Research Computing, Software Engineering"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=150&section=header&text=JAHIDUL%20ISLAM%20SOHEL&fontSize=34&fontColor=E6EDF3&fontAlignY=42&desc=QUANTITATIVE%20FINANCE%20%20%2F%20%20SOFTWARE%20ENGINEERING&descSize=12&descAlignY=67&color=0:080F1A,50:10243A,100:080F1A" width="100%" alt="Jahidul Islam Sohel — Quantitative Finance and Software Engineering"/>
 
 <br/>
 
 ### Computer Science & Engineering Student | Aspiring Quantitative Researcher
 
-*Applying computation, mathematics, and statistical thinking to problems in financial markets.*
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3200&pause=900&color=79C0FF&center=true&vCenter=true&width=620&lines=Computer+Science+%26+Engineering;Learning+Quantitative+Finance;Python+%7C+Statistics+%7C+Financial+Markets;Building+research-focused+software" alt="Animated profile tagline"/>
 
 [GitHub Profile](https://github.com/jhdlshadowAI) &nbsp;·&nbsp; [Repositories](https://github.com/jhdlshadowAI?tab=repositories)
 
@@ -72,7 +72,7 @@ I am particularly interested in how mathematical models, statistical methods, an
 
 ## What I am building toward
 
-My GitHub will serve as a public technical notebook and project portfolio. The goal is to publish work that can be inspected, reproduced, and critically evaluated.
+I use GitHub to keep my code, notes, and experiments organised. Over time, I want this page to become a useful record of what I have studied and built.
 
 | Project direction | Intended deliverable |
 |:--|:--|
@@ -86,7 +86,7 @@ My GitHub will serve as a public technical notebook and project portfolio. The g
 
 ## Research methodology
 
-I aim to hold every experiment to a consistent standard:
+When I work on a research project, I try to:
 
 1. **Define the hypothesis** — state the question and the economic or statistical rationale.
 2. **Establish data integrity** — document provenance, timestamps, missing values, and transformations.
@@ -97,7 +97,7 @@ I aim to hold every experiment to a consistent standard:
 
 > Code, models, and backtests published here are educational research—not investment advice, audited performance, or evidence of live trading results.
 
-## Current priorities
+## What I am learning now
 
 - Deepen probability, statistics, linear algebra, calculus, and optimization.
 - Improve Python-based numerical and statistical research workflows.
