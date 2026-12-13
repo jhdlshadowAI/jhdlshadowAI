@@ -4,6 +4,10 @@ A small, reproducible quantitative research project for studying how price trend
 
 > Research and education only. The regime labels are transparent heuristics, not forecasts or trading signals.
 
+## Run it in Google Colab
+
+**No local Python installation is needed.** [Open the runnable notebook in Google Colab](https://colab.research.google.com/github/jhdlshadowAI/jhdlshadowAI/blob/main/projects/market-regime-lab/notebooks/Market_Regime_Research_Lab.ipynb), then run the cells from top to bottom. It installs dependencies, runs the synthetic-data demo, displays the chart and output preview, and runs the tests. An optional final section lets you upload your own CSV.
+
 ## What it does
 
 - Loads daily closing prices from a CSV, or generates a deterministic synthetic series for a quick demo.
@@ -16,6 +20,8 @@ A small, reproducible quantitative research project for studying how price trend
 
 ```text
 market-regime-lab/
+├── notebooks/
+│   └── Market_Regime_Research_Lab.ipynb
 ├── src/market_regime_lab/
 │   ├── __init__.py
 │   ├── features.py
@@ -28,7 +34,7 @@ market-regime-lab/
 └── README.md
 ```
 
-## Quick start
+## Run locally
 
 Python 3.10 or newer is recommended. From the repository root:
 
