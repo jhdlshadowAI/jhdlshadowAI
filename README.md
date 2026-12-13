@@ -47,13 +47,19 @@ I am particularly interested in how mathematical models, statistical methods, an
 
 <div align="center">
 
-**Python & scientific computing**
+**Programming & scientific computing**
 
-<img src="https://skillicons.dev/icons?i=python,numpy,pytorch&theme=dark" alt="Python and scientific computing tools"/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
 
 **Tools & engineering — currently expanding**
 
-<img src="https://skillicons.dev/icons?i=cpp,git,linux,bash,jupyter,vscode&theme=dark" alt="C++, Git, Linux, Bash, Jupyter, and VS Code"/>
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 </div>
 
