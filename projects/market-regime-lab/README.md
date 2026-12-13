@@ -104,11 +104,21 @@ Thresholds are estimated from the sample distribution (median volatility and med
 4. Add walk-forward threshold estimation to eliminate full-sample look-ahead.
 5. Study whether regime-conditioned risk estimates improve portfolio risk management.
 
-## Tests
+## Tests and continuous integration
+
+Run the test suite locally:
 
 ```bash
-pytest
+python -m pip install -e ".[dev]"
+python -m pytest -q
 ```
+
+A GitHub Actions workflow runs the tests on relevant pushes and pull requests. The workflow is configured, but its first hosted run has not yet been verified.
+
+## Research documentation
+
+- [Research notes and experiment log](RESEARCH_NOTES.md)
+- [Contribution guidelines](CONTRIBUTING.md)
 
 ## License
 
