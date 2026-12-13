@@ -23,17 +23,19 @@ market-regime-lab/
 │   └── run.py
 ├── tests/
 │   └── test_features.py
+├── pyproject.toml
 ├── requirements.txt
 └── README.md
 ```
 
 ## Quick start
 
-Python 3.10 or newer is recommended.
+Python 3.10 or newer is recommended. From the repository root:
 
 ```bash
+cd projects/market-regime-lab
 python -m venv .venv
-# Windows: .venv\Scripts\activate
+# Windows: .venv\\Scripts\\activate
 source .venv/bin/activate
 
 pip install -r requirements.txt
