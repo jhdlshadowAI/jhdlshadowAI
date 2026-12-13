@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=150&section=header&text=JAHIDUL%20ISLAM%20SOHEL&fontSize=34&fontColor=E6EDF3&fontAlignY=42&desc=QUANTITATIVE%20FINANCE%20%20%2F%20%20SOFTWARE%20ENGINEERING&descSize=12&descAlignY=67&color=0:080F1A,50:10243A,100:080F1A" width="100%" alt="Jahidul Islam Sohel — Quantitative Finance and Software Engineering"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&section=header&text=JAHIDUL%20ISLAM%20SOHEL&fontSize=34&fontColor=E6EDF3&fontAlignY=38&desc=QUANTITATIVE%20FINANCE%20%20%2F%20%20SOFTWARE%20ENGINEERING&descSize=12&descAlignY=60&color=0:080F1A,50:10243A,100:080F1A" width="100%" alt="Animated navy header"/>
 
 <br/>
 
@@ -70,7 +70,7 @@ I am particularly interested in how mathematical models, statistical methods, an
 | Computer science | Data structures, algorithms, C++, operating systems |
 | Research workflow | Jupyter, Git, documentation, validation |
 
-## What I am building toward
+## Contribution activity\n\n<div align="center">\n\n<img src="https://raw.githubusercontent.com/jhdlshadowAI/jhdlshadowAI/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution graph snake" width="100%"/>\n\n</div>\n\n## What I am building toward
 
 I use GitHub to keep my code, notes, and experiments organised. Over time, I want this page to become a useful record of what I have studied and built.
 
