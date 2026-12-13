@@ -1,93 +1,115 @@
-<!--
-  Profile README for @jhdlshadowAI
-  Theme: modern, dark, professional
--->
+<!-- Profile README | @jhdlshadowAI | Quantitative Finance × Software Engineering -->
 
 <div align="center">
 
-# Jahidul Islam Sohel
+<img src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:0B1220,50:12304A,100:0B1220&text=JAHIDUL%20ISLAM%20SOHEL&fontColor=EAF2FF&fontSize=38&fontAlignY=48&desc=QUANTITATIVE%20FINANCE%20%7C%20SOFTWARE%20ENGINEERING&descAlignY=70&descSize=13" width="100%" alt="Jahidul Islam Sohel — Quantitative Finance and Software Engineering"/>
 
-### Computer Science & Engineering Student · Aspiring Quantitative Researcher
+### Computer Science & Engineering · Aspiring Quantitative Researcher
 
-Building at the intersection of **software engineering, mathematics, data, and financial markets**.
+**I explore how mathematics, statistics, and software can be combined to study financial markets.**
 
-<br/>
-
-<a href="https://github.com/jhdlshadowAI">
-  <img src="https://img.shields.io/badge/GitHub- jhdlshadowAI-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
-</a>
-<img src="https://img.shields.io/badge/Focus-Quant%20Finance-0A7EA4?style=for-the-badge" alt="Focus: Quant Finance"/>
-<img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-238636?style=for-the-badge" alt="Learning and building"/>
+[![GitHub](https://img.shields.io/badge/GitHub-jhdlshadowAI-111827?style=for-the-badge&logo=github)](https://github.com/jhdlshadowAI)
+[![Focus](https://img.shields.io/badge/FOCUS-QUANT%20RESEARCH-0F766E?style=for-the-badge)](#research-interests)
+[![Building](https://img.shields.io/badge/MODE-LEARN%20%2F%20BUILD%20%2F%20RESEARCH-1D4ED8?style=for-the-badge)](#current-direction)
 
 </div>
 
 ---
 
-## About
+## 01 / Profile
 
-I'm a Computer Science and Engineering student interested in using computation, mathematics, and rigorous research to understand financial markets.
+I'm a Computer Science and Engineering student building toward quantitative research and research-oriented software engineering.
 
-My long-term direction is **quantitative research**: developing a strong foundation in statistics, probability, financial mathematics, market microstructure, and research-driven programming.
+My interests sit at the intersection of:
 
-I value clear reasoning, reproducible experiments, robust software, and continuous learning over hype.
+- **Mathematics & statistics** — probability, statistical inference, optimization, and time-series methods.
+- **Financial markets** — derivatives, volatility, market microstructure, and quantitative trading research.
+- **Scientific computing** — Python-based numerical analysis, data workflows, and model experimentation.
+- **Engineering** — reliable, testable, documented tools for repeatable research.
 
-- **Primary interests:** Quantitative Finance, Statistical Modeling, Algorithmic Trading, Financial Data Science
-- **Programming:** Python; developing broader software engineering and systems skills
-- **Scientific stack:** NumPy · pandas · SciPy
-- **Also exploring:** C++, Git, Linux, APIs, data structures and algorithms
-- **Currently focused on:** Strengthening mathematics, statistics, Python research workflows, and practical portfolio projects
+I am early in this journey. This profile is a record of the skills I am developing, the experiments I conduct, and the projects I complete—not a claim of professional quant experience or live trading performance.
 
-## Technical interests
+## 02 / Research interests
+
+| Domain | Topics I am exploring |
+|:--|:--|
+| Quantitative research | Alpha research, hypothesis testing, model validation |
+| Statistical methods | Probability, inference, regression, time series |
+| Derivatives | Options pricing, Greeks, implied volatility, volatility surfaces |
+| Market structure | Liquidity, order books, execution, transaction costs |
+| Risk | Portfolio risk, drawdowns, sensitivity, stress testing |
+| Research engineering | Data quality, reproducibility, backtesting infrastructure |
+
+## 03 / Technical toolkit
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+**Working with**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+
+**Expanding my engineering toolkit**
+
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 </div>
 
-## Research & learning roadmap
+## 04 / Current direction
 
-| Area | Direction |
-|---|---|
-| Mathematics | Linear algebra, calculus, optimization |
-| Probability & statistics | Statistical inference, time series, stochastic processes |
-| Quantitative finance | Derivatives, options, pricing, risk |
-| Market research | Market microstructure, execution, market data |
-| Computing | Python, C++, algorithms, data engineering |
-| Research practice | Backtesting, validation, reproducibility |
+- Strengthening the mathematical foundations required for quantitative finance.
+- Developing disciplined Python workflows for numerical and statistical research.
+- Studying derivatives, options, volatility, and market microstructure.
+- Improving software engineering fundamentals: algorithms, testing, version control, and system design.
+- Turning learning into small, documented, reproducible projects.
 
-## Featured work
+## 05 / Selected work
 
-I'm building this portfolio progressively. Projects will be added when they include documented methodology, reproducible code, and clear limitations.
+*The portfolio is under active development. Only completed and documented work will be listed here.*
 
-- **Quantitative research** — statistical experiments, financial time-series analysis, and model evaluation.
-- **Options & derivatives** — pricing models, Greeks, volatility analysis, and risk experiments.
-- **Market data engineering** — data collection, cleaning, validation, and research-ready datasets.
-- **Software engineering** — reusable Python tools, testing, documentation, and clean architecture.
+| Project track | Planned research output |
+|:--|:--|
+| Quant research lab | Reproducible experiments on financial time series |
+| Options research | Pricing, Greeks, implied-volatility and scenario analysis |
+| Backtesting framework | Event-aware testing with costs and risk controls |
+| Market data toolkit | Data ingestion, cleaning, validation, and diagnostics |
+| Research utilities | Reusable Python modules, tests, and technical documentation |
 
-> Research note: educational experiments and backtests are not evidence of live trading performance or investment recommendations.
+## 06 / Research standards
 
-## Principles
+A result is only as credible as the process behind it.
 
-- Measure before making claims.
-- Avoid look-ahead bias, data leakage, and survivorship bias.
-- Include transaction costs and realistic execution assumptions.
-- Prefer reproducible research over impressive-looking results.
-- Document assumptions, limitations, and failed experiments.
+- **No look-ahead bias:** information must only be used when it would have been available.
+- **No data leakage:** training, validation, and test boundaries must remain intact.
+- **Survivorship awareness:** account for assets that disappeared or became untradeable.
+- **Realistic costs:** model fees, spreads, slippage, and execution constraints where relevant.
+- **Reproducibility:** document data sources, assumptions, parameters, and environment.
+- **Honest reporting:** disclose uncertainty, limitations, and negative results.
 
-## Connect
+> All trading-related code and analysis shared here are for education and research. Backtests do not establish future returns or live trading performance.
 
-- GitHub: [@jhdlshadowAI](https://github.com/jhdlshadowAI)
+## 07 / GitHub activity
 
 <div align="center">
 
-*Learning deeply. Building carefully. Researching rigorously.*
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=jhdlshadowAI&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&rank_icon=github" alt="GitHub profile statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhdlshadowAI&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most used languages"/>
+
+<img src="https://streak-stats.demolab.com?user=jhdlshadowAI&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
+
+</div>
+
+## 08 / Connect
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/Explore%20my%20repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jhdlshadowAI?tab=repositories)
+
+**Learn with rigor. Build with discipline. Research with evidence.**
 
 </div>
